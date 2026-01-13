@@ -1,0 +1,124 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Page background */
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Main wrapper */
+div {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.hdeader {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+  padding: 25px;
+}
+
+/* Logo section */
+.hdeader img:first-child {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.hdeader img {
+  vertical-align: middle;
+}
+
+/* Navigation */
+nav {
+  margin-top: 15px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav li:hover {
+  color: #ffeb3b;
+}
+
+/* Highlighted menu item */
+#uy {
+  border-bottom: 2px solid #ffeb3b;
+}
+
+/* Header title */
+.hdeader h1 {
+  margin-top: 20px;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+/* Main section */
+section {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+section h3 {
+  font-size: 26px;
+  color: #0d47a1;
+  margin-bottom: 15px;
+}
+
+section p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Link button */
+section a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #1976d2;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+section a:hover {
+  background: #0d47a1;
+}
+
+/* Quote area */
+p {
+  text-align: center;
+  margin: 40px 0 10px;
+  font-weight: bold;
+}
+
+blockquote {
+  max-width: 900px;
+  margin: auto;
+  background: #f1f5f9;
+  padding: 25px;
+  border-left: 5px solid #1976d2;
+  font-style: italic;
+  color: #444;
+}
